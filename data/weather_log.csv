@@ -48,3 +48,4 @@ timestamp_utc,date_utc,f3_temp_c,f3_weather,f3_wind_kn,f3_wind_dir,f2_temp_c,f2_
 2026-11-29 14:01:03,2026-11-29,16.7,Clouds,4.8,SE,16.2,Clouds,4.5,SSE,17.8,Clear,4.0,SE,18.7,Clouds,0.7,E
 2026-11-30 14:01:13,2026-11-30,17.3,Clear,8.2,ESE,16.8,Clouds,5.3,SE,18.0,Clear,4.1,SE,18.0,Clear,2.0,N
 2026-12-01 14:01:11,2026-12-01,16.9,Clear,5.6,SE,17.2,Clear,7.0,ESE,18.7,Clear,6.0,SE,17.9,Clouds,6.0,ESE
+2026-12-02 14:01:10,2026-12-02,17.0,Clouds,3.1,SE,17.1,Clear,5.9,SE,18.2,Clear,7.0,SE,17.9,Clouds,6.0,ESE
